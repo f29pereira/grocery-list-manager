@@ -7,3 +7,35 @@ export const FIXTURE_SHARED_UI = {
     goBack: "Back",
   },
 };
+
+/**
+ * Mocked data for error codes
+ */
+export const FIXTURE_ERROR_CODES = {
+  firebase: {
+    invalidEmail: "auth/invalid-email",
+  },
+  firestore: {
+    unauthenticated: "unauthenticated",
+    permissionDenied: "permission-denied",
+    unavailable: "unavailable",
+    notFound: "not-found",
+  },
+};
+
+/**
+ * Mocked data for error messages
+ */
+export const FIXTURE_ERROR_MESSAGES = {
+  generic: "Sorry, something went wrong. Please try again later.",
+  firebase: {
+    userToken: "Your session has expired. Please sign in.",
+    networkRequestFailed:
+      "Network error. Please check your connection and try again.",
+  },
+  firestore: {
+    getDoc: "This item no longer exists",
+    updateDoc: "Couldn't save your changes. This item no longer exists",
+    permissionDenied: "You don't have permission to save this. Please sign in.",
+  },
+};

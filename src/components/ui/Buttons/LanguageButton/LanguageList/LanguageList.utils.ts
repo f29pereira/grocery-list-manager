@@ -5,7 +5,7 @@ import type { SupportedLanguages } from "@/types/common.types";
  * @param localeCode locale code
  *
  * @example getLocaleCode(en)
- * // EN
+ * // (EN)
  */
 export const getUppercaseLocaleCode = (localeCode: SupportedLanguages) => {
   return `(${localeCode.toUpperCase()})`;

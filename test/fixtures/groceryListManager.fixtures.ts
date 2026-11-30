@@ -18,6 +18,18 @@ export const FIXTURE_SHARED_UI = {
   buttons: {
     close: "Close menu",
     goBack: "Back",
+    languageButton: {
+      utils: {
+        languageName: {
+          en: "English",
+          pt: "Português",
+        },
+        uppercaseCode: {
+          en: "(EN)",
+          pt: "(PT)",
+        },
+      },
+    },
   },
 };
 

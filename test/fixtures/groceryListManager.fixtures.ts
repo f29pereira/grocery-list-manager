@@ -1,4 +1,17 @@
 /**
+ * Mocked data for the PageNotFound component
+ */
+export const FIXTURE_PAGE_NOT_FOUND = {
+  logoLink: "Grocery List",
+  title: "Ooops!",
+  error: "Error",
+  errorCode: "404",
+  errorDescription: "- Page not found",
+  message:
+    "Sorry, the page you are looking for doesn't exist or it isn't available at the moment.",
+};
+
+/**
  * Mocked data for the shared UI components
  */
 export const FIXTURE_SHARED_UI = {

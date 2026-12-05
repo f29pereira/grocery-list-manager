@@ -34,6 +34,7 @@ export const FIXTURE_SHARED_UI = {
       },
       label: "Switch language, current selected",
     },
+    pillButton: "My Button"
   },
 };
 

@@ -34,7 +34,13 @@ export const FIXTURE_SHARED_UI = {
       },
       label: "Switch language, current selected",
     },
-    pillButton: "My Button"
+    pillButton: "My Button",
+    themeSwitcher: {
+      paragraph: "Select a theme",
+      system: "System",
+      light: "Light",
+      dark: "Dark",
+    },
   },
 };
 

@@ -43,8 +43,7 @@ export default function Credits() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            f29.pereira
-            <span className="sr-only">{t("credits.new-tab")}</span>
+            f29.pereira <span className="sr-only">{t("credits.new-tab")}</span>
           </a>
         </div>
       </div>

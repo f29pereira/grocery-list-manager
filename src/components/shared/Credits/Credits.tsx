@@ -11,6 +11,8 @@ import { useTranslation } from "react-i18next";
 export default function Credits() {
   const { t } = useTranslation();
 
+  const currentDate = new Date().getFullYear();
+
   return (
     <div
       className="font-bold 
@@ -21,7 +23,7 @@ export default function Credits() {
         <div className="flex justify-center items-center mb-4 lg:mb-0">
           <span className="sr-only">{t("credits.copyright")}</span>
           <FaRegCopyright className="text-lg mr-2" aria-hidden="true" />
-          <span className="mr-2">2026</span>
+          <span className="mr-2">{currentDate}</span>
           <span className="mr-2">Grocery List</span>
         </div>
 

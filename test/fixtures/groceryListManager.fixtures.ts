@@ -12,6 +12,19 @@ export const FIXTURE_PAGE_NOT_FOUND = {
 };
 
 /**
+ * Mocked data for the shared components
+ */
+export const FIXTURE_SHARED = {
+  credits: {
+    copyright: "Copyright",
+    appName: "Grocery List",
+    madeBy: "Made by",
+    createdBy: "f29.pereira Opens in a new tab",
+    gitHubLink: "https://github.com/f29pereira",
+  },
+};
+
+/**
  * Mocked data for the shared UI components
  */
 export const FIXTURE_SHARED_UI = {

@@ -15,12 +15,37 @@ export const FIXTURE_PAGE_NOT_FOUND = {
  * Mocked data for the shared components
  */
 export const FIXTURE_SHARED = {
+  // Credits component
   credits: {
     copyright: "Copyright",
     appName: "Grocery List",
     madeBy: "Made by",
     createdBy: "f29.pereira Opens in a new tab",
     gitHubLink: "https://github.com/f29pereira",
+  },
+  footer: {
+    // FooterNav component
+    nav: {
+      company: {
+        title: "Company",
+        aboutLink: "About",
+      },
+      legal: {
+        title: "Legal",
+        privacyPolicyLink: "Privacy Policy",
+        termsOfServiceLink: "Terms of Service",
+      },
+      support: {
+        title: "Support",
+        contactLink: "Contact",
+        supportLink: "Support",
+      },
+      social: {
+        x: "X",
+        facebook: "Facebook",
+        instragram: "Instagram",
+      },
+    },
   },
 };
 
@@ -29,9 +54,10 @@ export const FIXTURE_SHARED = {
  */
 export const FIXTURE_SHARED_UI = {
   buttons: {
-    close: "Close menu",
-    goBack: "Back",
+    close: "Close menu", // CloseButton component
+    goBack: "Back", // GoBackButton component
     languageButton: {
+      // LanguageList component
       languageList: {
         supportedLanguages: ["en", "pt"] as const,
         utils: {
@@ -45,9 +71,10 @@ export const FIXTURE_SHARED_UI = {
           },
         },
       },
-      label: "Switch language, current selected",
+      label: "Switch language, current selected", // LanguageButton component
     },
-    pillButton: "My Button",
+    pillButton: "My Button", // PillButton component
+    // ThemeSwitcher component
     themeSwitcher: {
       paragraph: "Select a theme",
       system: "System",

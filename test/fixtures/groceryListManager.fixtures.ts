@@ -20,6 +20,11 @@ export const FIXTURE_SHARED = {
     id: "1",
     message: "Something went wrong",
   },
+  // FieldLabel component
+  fieldLabel: {
+    inputId: "my-input",
+    labelText: "Field Label",
+  },
   // Credits component
   credits: {
     copyright: "Copyright",

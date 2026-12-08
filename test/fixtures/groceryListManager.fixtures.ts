@@ -25,6 +25,11 @@ export const FIXTURE_SHARED = {
     inputId: "my-input",
     labelText: "Field Label",
   },
+  // SubmitMessage component
+  submitMessage: {
+    success: "Task completed successfully",
+    error: "An error occurred",
+  },
   // Credits component
   credits: {
     copyright: "Copyright",

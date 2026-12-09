@@ -15,6 +15,10 @@ export const FIXTURE_PAGE_NOT_FOUND = {
  * Mocked data for the shared components
  */
 export const FIXTURE_SHARED = {
+  nav: {
+    // DesktopLinksList and MobileLinksList
+    homeLink: "Home",
+  },
   // FieldErrorMessage component
   fieldErrorMessage: {
     id: "1",

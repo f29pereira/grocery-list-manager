@@ -16,8 +16,10 @@ export const FIXTURE_PAGE_NOT_FOUND = {
  */
 export const FIXTURE_SHARED = {
   nav: {
-    // DesktopLinksList and MobileLinksList
+    // DesktopLinksList and MobileLinksList components
     homeLink: "Home",
+    // MobileNav component
+    mobileNavDialog: "Menu",
   },
   // FieldErrorMessage component
   fieldErrorMessage: {

@@ -19,7 +19,7 @@ describe("LogoHomeLink component", () => {
 
     expect(screen.getByRole("link")).toHaveAttribute(
       "href",
-      FIXTURE_SHARED.logo.link,
+      FIXTURE_SHARED.logoLink.link,
     );
   });
 });

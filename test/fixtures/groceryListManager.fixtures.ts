@@ -15,6 +15,11 @@ export const FIXTURE_PAGE_NOT_FOUND = {
  * Mocked data for the shared components
  */
 export const FIXTURE_SHARED = {
+  // LogoHomeLink and FooterLogo components
+  logoLink: {
+    name: "Grocery List",
+    link: "/",
+  },
   nav: {
     // DesktopLinksList and MobileLinksList components
     homeLink: "Home",

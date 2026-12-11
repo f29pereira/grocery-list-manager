@@ -18,7 +18,7 @@ describe("FooterLogo component", () => {
     );
 
     expect(
-      screen.getByRole("link", { name: FIXTURE_SHARED.logo.name }),
-    ).toHaveAttribute("href", FIXTURE_SHARED.logo.link);
+      screen.getByRole("link", { name: FIXTURE_SHARED.logoLink.name }),
+    ).toHaveAttribute("href", FIXTURE_SHARED.logoLink.link);
   });
 });

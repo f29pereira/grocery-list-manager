@@ -21,13 +21,17 @@ export default function Logo({ styles }: LogoProps) {
       <TbPaperBag className="text-2xl sm:text-3xl" aria-hidden="true" />
 
       {/*Viewports < 640px*/}
-      <span className="sr-only md:hidden">Grocery List</span>
+      <span className="sr-only md:hidden" data-testid="full-name-label">
+        Grocery List
+      </span>
       <span className="text-2xl tracking-widest md:hidden" aria-hidden="true">
         GL
       </span>
 
       {/*Viewports >= 640px*/}
-      <span className="hidden md:inline md:text-3xl">Grocery List</span>
+      <span className="hidden md:inline md:text-3xl" data-testid="full-name">
+        Grocery List
+      </span>
     </div>
   );
 }

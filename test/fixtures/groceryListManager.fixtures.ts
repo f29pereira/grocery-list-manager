@@ -78,6 +78,19 @@ export const FIXTURE_SHARED = {
       },
     },
   },
+  // Step component
+  step: {
+    iconId: "step-icon",
+    checkmarkIconId: "step-complete-icon",
+    number: 1,
+    stepUppercase: "STEP",
+    description: "Account",
+    circleContainerId: "step-circle-container",
+    styles: {
+      selected: "bg-green-900",
+      notSelected: "bg-green-600",
+    },
+  },
 };
 
 /**

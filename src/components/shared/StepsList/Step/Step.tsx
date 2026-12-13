@@ -36,11 +36,13 @@ export default function Step({
           "lg:w-10 lg:h-10",
           isSelected ? "bg-green-900" : "bg-green-600",
         )}
+        data-testid="step-circle-container"
       >
         {!isSelected && isCompleted ? (
           <IoMdCheckmark
             className="text-2xl text-white 
                       motion-safe:animate-pop-in"
+            data-testid="step-complete-icon"
           />
         ) : (
           getStepNumberIcon(number)

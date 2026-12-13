@@ -29,5 +29,7 @@ export const getStepNumberIcon = (stepNumber: number) => {
     return null;
   }
 
-  return <Icon className="text-base text-white lg:text-xl" />;
+  return (
+    <Icon className="text-base text-white lg:text-xl" data-testid="step-icon" />
+  );
 };

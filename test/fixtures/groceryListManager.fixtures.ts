@@ -1,3 +1,15 @@
+import type { UserDetails } from "@/contexts/AuthContext/AuthContext/AuthContext.type";
+
+/**
+ * Mocked data for the user details
+ */
+export const FIXTURE_USER_DETAILS: UserDetails = {
+  initialsAvatarColor: "green",
+  avatarUrl: "",
+  firstName: "John",
+  lastName: "Doe",
+};
+
 /**
  * Mocked data for the PageNotFound component
  */

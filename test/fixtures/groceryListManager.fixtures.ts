@@ -134,6 +134,7 @@ export const FIXTURE_SHARED_UI = {
 export const FIXTURE_ERROR_CODES = {
   firebase: {
     invalidEmail: "auth/invalid-email",
+    invalidCredential: "auth/invalid-credential",
   },
   firestore: {
     unauthenticated: "unauthenticated",

@@ -14,7 +14,7 @@ export const isUserInvalid = (error: unknown) => {
 /**
  * Returns a custom error message for a given auth related Firebase error
  * @param t error messages translation
- * @param error Firebase error
+ * @param error Firebase error code
  */
 export const getGenericAuthErrorMessage = (
   t: TFunction<"translation", undefined>,
@@ -31,7 +31,7 @@ export const getGenericAuthErrorMessage = (
 /**
  * Returns a custom error message for a given sign in user related Firebase error
  * @param t error messages translation
- * @param error Firebase error
+ * @param error Firebase error code
  */
 export const getGenericSignInAuthErrorMessage = (
   t: TFunction<"translation", undefined>,

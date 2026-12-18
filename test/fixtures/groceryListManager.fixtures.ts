@@ -135,6 +135,8 @@ export const FIXTURE_ERROR_CODES = {
   firebase: {
     invalidEmail: "auth/invalid-email",
     invalidCredential: "auth/invalid-credential",
+    networkRequestFailed: "auth/network-request-failed",
+    tooManyRequests: "auth/too-many-requests",
   },
   firestore: {
     unauthenticated: "unauthenticated",
@@ -153,6 +155,7 @@ export const FIXTURE_ERROR_MESSAGES = {
     userToken: "Your session has expired. Please sign in.",
     networkRequestFailed:
       "Network error. Please check your connection and try again.",
+    tooManyRequests: "Too many attempts. Please wait a moment and try again.",
   },
   firestore: {
     getDoc: "This item no longer exists",

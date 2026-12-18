@@ -137,6 +137,8 @@ export const FIXTURE_ERROR_CODES = {
     invalidCredential: "auth/invalid-credential",
     networkRequestFailed: "auth/network-request-failed",
     tooManyRequests: "auth/too-many-requests",
+    invalidUserToken: "auth/invalid-user-token",
+    userTokenExpired: "auth/user-token-expired",
   },
   firestore: {
     unauthenticated: "unauthenticated",

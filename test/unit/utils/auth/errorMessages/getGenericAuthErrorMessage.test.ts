@@ -13,17 +13,17 @@ const customErrorMessage = FIXTURE_ERROR_MESSAGES.firebase;
  * Unit test for the function: getGenericAuthErrorMessage
  */
 describe("getGenericAuthErrorMessage function", () => {
-  it("returns undefined if the given error doesn't match the 'auth/network-request-failed' or 'auth/too-many-requests' Firebase errors", () => {
+  it("returns undefined if the given error code doesn't match the 'auth/network-request-failed' or 'auth/too-many-requests' Firebase errors", () => {
     expect(getGenericAuthErrorMessage(i18n.t, "")).toBe(undefined);
   });
 
-  it("returns an error message for the 'auth/network-request-failed' Firebase error", () => {
+  it("returns an error message for the 'auth/network-request-failed' Firebase error code", () => {
     expect(
       getGenericAuthErrorMessage(i18n.t, fireBaseErrors.networkRequestFailed),
     ).toBe(customErrorMessage.networkRequestFailed);
   });
 
-  it("returns an error message for the 'auth/too-many-requests' Firebase error", () => {
+  it("returns an error message for the 'auth/too-many-requests' Firebase error code", () => {
     expect(
       getGenericAuthErrorMessage(i18n.t, fireBaseErrors.tooManyRequests),
     ).toBe(customErrorMessage.tooManyRequests);

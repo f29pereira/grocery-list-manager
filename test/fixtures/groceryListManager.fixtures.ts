@@ -161,6 +161,7 @@ export const FIXTURE_AUTH = {
         deleteButton: "Remove saved photo",
         initialsAvatar: {
           changeColorButton: "Change avatar color",
+          colorInput: "red",
         },
       },
     },

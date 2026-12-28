@@ -158,6 +158,10 @@ export const FIXTURE_AUTH = {
           inputId: "avatar-image",
         },
         revertButton: "Revert to saved photo",
+        deleteButton: "Remove saved photo",
+        initialsAvatar: {
+          changeColorButton: "Change avatar color",
+        },
       },
     },
   },

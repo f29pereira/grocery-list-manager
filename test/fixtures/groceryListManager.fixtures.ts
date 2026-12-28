@@ -152,6 +152,12 @@ export const FIXTURE_AUTH = {
           label: "First name",
         },
       },
+      avatar: {
+        addImageInput: {
+          label: "Add Avatar Image",
+          inputId: "avatar-image",
+        },
+      },
     },
   },
 };

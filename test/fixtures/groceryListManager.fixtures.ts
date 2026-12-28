@@ -157,6 +157,7 @@ export const FIXTURE_AUTH = {
           label: "Add Avatar Image",
           inputId: "avatar-image",
         },
+        revertButton: "Revert to saved photo",
       },
     },
   },

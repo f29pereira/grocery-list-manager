@@ -136,6 +136,7 @@
         "title": "Detalhes do Utilizador",
         "title-label": "Etapa 3 de 3 Detalhes to Utilizador",
         "avatar": {
+          "addBtn": "Adicinar foto do Avatar",
           "invalid-format": "Foto inválida. Por favor, faça upload de uma fototgrafia WebP, PNG ou JPEG.",
           "invalid-size": "Foto demasiado grande. Por favor, faça upload de uma fotografia com menos de 500 KB."
         },

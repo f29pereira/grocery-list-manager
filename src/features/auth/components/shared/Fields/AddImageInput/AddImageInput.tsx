@@ -32,7 +32,9 @@ export default function AddImageInput() {
       htmlFor="avatar-image"
     >
       <MdAddAPhoto className="text-2xl text-brand" aria-hidden="true" />
-      <span className="sr-only">Add Avatar Image</span>
+      <span className="sr-only">
+        {t("forms.signUp.user-details-step.avatar.addBtn")}
+      </span>
       <input
         className="sr-only"
         id="avatar-image"

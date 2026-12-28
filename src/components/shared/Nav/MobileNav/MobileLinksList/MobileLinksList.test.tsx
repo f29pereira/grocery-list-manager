@@ -13,7 +13,7 @@ const mockHandleOnClick = vi.fn();
  * Unit test for component: MobileLinksList
  */
 describe("MobileLinksList component", () => {
-  it("renders the home link and calls the handleOnClic function when clicked", async () => {
+  it("renders the home link and calls the handleOnClick function when clicked", async () => {
     renderWithReactRouterProvider(
       <I18nextProvider i18n={i18n}>
         <MobileLinksList handleOnClick={mockHandleOnClick} />

@@ -12,7 +12,7 @@ const addImageInput = FIXTURE_AUTH.shared.fields.avatar.addImageInput;
  * Unit test for component: AddImageInput
  */
 describe("AddImageInput component", () => {
-  it("renders an file input with screen reader only label", () => {
+  it("renders a file input with screen reader only label", () => {
     renderWithForm(
       <I18nextProvider i18n={i18n}>
         <AddImageInput />

@@ -141,6 +141,22 @@ export const FIXTURE_SHARED_UI = {
 };
 
 /**
+ * Mocked data for the auth feature components
+ */
+export const FIXTURE_AUTH = {
+  shared: {
+    fields: {
+      nameFields: {
+        firstName: {
+          inputId: "first-name",
+          label: "First name",
+        },
+      },
+    },
+  },
+};
+
+/**
  * Mocked data for error codes
  */
 export const FIXTURE_ERROR_CODES = {

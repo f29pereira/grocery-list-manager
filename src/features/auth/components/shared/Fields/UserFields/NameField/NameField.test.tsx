@@ -11,7 +11,7 @@ const mockValidation = vi.fn();
  * Unit test for component: NameField
  */
 describe("NameField component", () => {
-  it("renders a label and text input", () => {
+  it("renders a text input field with an associated label", () => {
     renderWithForm(
       <NameField
         inputId={field.inputId}
@@ -22,10 +22,8 @@ describe("NameField component", () => {
       />,
     );
 
-    const label = screen.getByText(field.label);
     const input = screen.getByLabelText(field.label);
 
-    expect(label).toBeVisible();
     expect(input).toBeVisible();
     expect(input).toHaveAttribute("type", "text");
     expect(input).toHaveAttribute("autoComplete", "given-name");

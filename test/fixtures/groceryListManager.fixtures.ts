@@ -147,6 +147,9 @@ export const FIXTURE_AUTH = {
   shared: {
     fields: {
       emailFieldLabel: "Email",
+      passwordField: {
+        label: "Password",
+      },
       nameFields: {
         firstName: {
           inputId: "first-name",

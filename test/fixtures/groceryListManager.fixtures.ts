@@ -153,6 +153,18 @@ export const FIXTURE_AUTH = {
           showLabel: "Show password",
           dontShowLabel: "Hide password",
         },
+        passwordRules: {
+          list: {
+            length: "Must be 8-64 characters long",
+            upperCase: "At least 1 uppercase character",
+            numeric: "At least 1 numeric character",
+            special: "At least 1 special character (e.g ! @ # % $)",
+          },
+          validation: {
+            checked: "Checked",
+            unchecked: "Unchecked",
+          },
+        },
       },
       nameFields: {
         firstName: {

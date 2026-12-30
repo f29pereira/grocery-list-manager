@@ -29,6 +29,7 @@ export default function InitialsAvatar({
           <FaRegUserCircle
             className="text-5xl motion-safe:animate-pop-in"
             aria-hidden="true"
+            data-testid="user-icon"
           />
         ) : (
           <>

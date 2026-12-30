@@ -185,6 +185,7 @@ export const FIXTURE_AUTH = {
         },
       },
     },
+    loadingUser: "Loading your account ...",
   },
 };
 

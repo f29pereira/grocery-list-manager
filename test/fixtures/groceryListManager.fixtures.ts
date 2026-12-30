@@ -149,6 +149,10 @@ export const FIXTURE_AUTH = {
       emailFieldLabel: "Email",
       passwordField: {
         label: "Password",
+        toggleBtn: {
+          showLabel: "Show password",
+          dontShowLabel: "Hide password",
+        },
       },
       nameFields: {
         firstName: {

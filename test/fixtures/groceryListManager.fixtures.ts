@@ -199,6 +199,13 @@ export const FIXTURE_AUTH = {
       link: "/password-reset",
     },
   },
+  signUp: {
+    signUpLink: {
+      message: "Don't have an account ?",
+      name: "Sign Up",
+      link: "/sign-up",
+    },
+  },
 };
 
 /**

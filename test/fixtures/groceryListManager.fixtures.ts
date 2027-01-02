@@ -187,6 +187,16 @@ export const FIXTURE_AUTH = {
     },
     loadingUser: "Loading your account ...",
   },
+  signIn: {
+    signInLink: {
+      name: "Back to Login",
+      link: "/sign-in",
+    },
+    forgotPasswordLink: {
+      name: "Forgot Password ?",
+      link: "/password-reset",
+    },
+  },
 };
 
 /**

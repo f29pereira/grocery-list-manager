@@ -40,6 +40,8 @@ export const FIXTURE_SHARED = {
   nav: {
     // DesktopLinksList and MobileLinksList components
     homeLink: "Home",
+    // MobileNavToggle component
+    mobileNavBtn: "Mobile navigation",
     // MobileNav component
     mobileNavDialog: "Menu",
   },

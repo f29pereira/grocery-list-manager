@@ -31,15 +31,12 @@ describe("PasswordRules component", () => {
     expect(specialRule).toBeVisible();
   });
 
-  // OR:
   it("if a rule is valid it has a 'Checked' accessible text", async () => {
     render(
       <I18nextProvider i18n={i18n}>
         <PasswordRules password="Test@1234" />
       </I18nextProvider>,
     );
-
-    screen.debug();
 
     const rulesValidation = await screen.findAllByText(ruleValidation.checked);
 

@@ -3,7 +3,7 @@ import Card from "@/components/shared/Card/Card";
 import LogoHomeLink from "@/components/ui/Links/LogoHomeLink/LogoHomeLink";
 import CardContentWrapper from "@/components/shared/Card/CardContentWrapper/CardContentWrapper";
 import AuthenticateAccountForm from "./AuthenticateAccountForm/AuthenticateAccountForm";
-import AppLink from "@/components/ui/Links/AppLink/AppLink";
+import SignUpLink from "./AuthenticateAccountForm/SignUpLink/SignUpLink";
 import Circles from "@/components/shared/Icons/GlowingIcons/Circles/Circles";
 
 /**
@@ -39,19 +39,8 @@ export default function SignIn() {
         {/*TO DO: Add Google account*/}
 
         {/*Sign Up link*/}
-        <div className="flex justify-center items-center gap-2 mt-10 mb-4">
-          <p className="text-paragraph">{t("forms.signIn.signUp-message")}</p>
-          <AppLink
-            styles="font-bold 
-                  text-base text-link
-                  theme-transition
-                  hover:text-link-hover 
-                  hover:underline hover:underline-offset-8 
-                  hover:decoration-text-link"
-            to="/sign-up"
-          >
-            {t("forms.signIn.signUp-link")}
-          </AppLink>
+        <div className="mt-10 mb-4">
+          <SignUpLink />
         </div>
       </CardContentWrapper>
 
